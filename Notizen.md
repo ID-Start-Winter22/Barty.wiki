@@ -5,3 +5,9 @@
 * Würzig
 * Bitter
 * Erfrischend
+
+**Eventuell**
+* Favoriten anlegen
+* Betrunkenheitstest
+
+
