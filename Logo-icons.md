@@ -5,6 +5,8 @@
 * Drinkio
 * Bartini
 * Ondrink
+* Mixery
+* Chatco
 
 # **Mögliche Logos für den Chatbot**
 
