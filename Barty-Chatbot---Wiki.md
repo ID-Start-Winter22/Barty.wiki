@@ -8,3 +8,4 @@
 - Tatjana Yauseyenka [t.yauseyenka@hm.edu]
 - Linus Pihan [l.pihan@hm.edu]
 - Una Beganovic [una.beganovic@hm.edu]
+
