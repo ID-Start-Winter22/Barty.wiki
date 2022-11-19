@@ -1,5 +1,5 @@
 # Konzeptplanung
-### Projektidee (Zusammenfassen)
+### Projektidee (Noch zusammenfassen)
 Ein Bot der je nach Bedürfnis/Mood/Geschmack Retzepte für alkoholische und nicht alkoholische Getränke anbietet, und tipps zu Zubereitung gibt.
 
 **Kriterien:**
