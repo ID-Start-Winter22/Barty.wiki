@@ -47,13 +47,14 @@ Ein Bot der je nach Bedürfnis/Mood/Geschmack Retzepte für alkoholische und nic
 * Unterhaltung
 
 ### Storyboard
-# User Research
+# User-Research
 ### Stackholdermap
 ### Interviewleitfaden
 Der Interviewleitfanden kann sich [Hier](https://acrobat.adobe.com/link/track?uri=urn:aaid:scds:US:d8a9883b-3890-30fa-8d75-6efa65e7858f) angeschaut werden 
 ### Interviewergebnisse
 ### Umfrageergebnisse
-https://docs.google.com/forms/d/17bksAq3IN2gMMCsDua-eZtHi-q6kxogfuSQ29SoZByU/edit?ts=63650d0b
+Im Rahmen des des User-Researchs haben wir eine [Google Umfrage](https://docs.google.com/forms/d/17bksAq3IN2gMMCsDua-eZtHi-q6kxogfuSQ29SoZByU/edit?ts=63650d0b) erstellt. An dieser haben 86 Personen teilgenommen (Stand: 19.11.2022).
+
 (Teilnehmer: 86 Personen - Stand: 18.11.2022)
 <img src="https://github.com/ID-Start-Winter22/chat-team-8/blob/d9a54387ddd16c882eb57aeffcf0833b38eafa00/User%20Research/Umfrageergebisse.png" width="900">
 ### Synthese
