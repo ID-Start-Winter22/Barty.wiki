@@ -50,7 +50,7 @@ Ein Bot der je nach Bedürfnis/Mood/Geschmack Retzepte für alkoholische und nic
 ### Charakterbeschreibung des Chatbots
 # User-Research
 ### Stackholdermap
-<img src="https://raw.githubusercontent.com/ID-Start-Winter22/chat-team-8/main/User%20Research/Stackholdermap/Stakeholder%20Map.png?token=GHSAT0AAAAAAB2X2QVOBUC7Z4BMDGJHVOB4Y3Y47UA" width="900">
+<img src="https://github.com/ID-Start-Winter22/chat-team-8/blob/4808d642c72bb8b69f5fa03a3e3adcbca945ed88/User%20Research/Stackholdermap/Stakeholder%20Map.png" width="900">
 
 ### Interviewleitfaden
 Der Interviewleitfanden kann sich [Hier](https://acrobat.adobe.com/link/track?uri=urn:aaid:scds:US:d8a9883b-3890-30fa-8d75-6efa65e7858f) angeschaut werden 
