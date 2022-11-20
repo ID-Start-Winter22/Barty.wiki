@@ -1,0 +1,29 @@
+# NICHT FINAL SORRY LEUTE ICH MACH ES BESSER KUSS UNA <3 
+![BannerPrototype](https://user-images.githubusercontent.com/117378935/202908932-78169d53-4565-4252-880a-a3b686f88b89.png)
+
+# Barty sagt "Hi!" 👋🍹
+
+Lust auf einen Mojito oder lieber eine Margarita? [😎](https://emojipedia.org/smiling-face-with-sunglasses/) Barty hat alles. Dein persönlicher Barkeeper, der dir fast (!) alle Wünsche erfüllt. Leider kann er sie nicht selbst zubereiten, aber er unterstützt dich dabei, dein Wissen über Cocktails zu erweitern und die große Welt der Cocktails zu erkunden! Mit seiner lockeren Herangehensweise und seinem Witz kann er dich beraten, wie du das perfekte Getränk für dich und deine Freunde zubereiten kannst! 
+
+Du weißt nicht, was du trinken sollst? Keine Sorge, Barty kann dir nach dem Zufallsprinzip einen vorschlagen oder dir empfehlen, was du mit den Zutaten machen kannst, die du zu Hause hast.
+
+<img align="right" width="450" height="300" src="https://user-images.githubusercontent.com/117378935/202910074-a1dddcd6-0223-48e3-8c1e-607e25b08b54.png">
+
+Egal ob zu Hause oder in einem Bar, er kann echt hilfreich sein. 
+
+
+
+
+
+
+
+# Das Team
+
+![IMG_1106](https://user-images.githubusercontent.com/116882946/202682981-4b737b6e-d147-4a7c-bb76-107f60e5ceef.PNG)
+
+| Name  | E-Mail |
+| ------------- | ------------- |
+| Julia Oberhauser  | joberhau@hm.edu  |
+| Tatjana Yauseyenka  | t.yauseyenka@hm.edu  |
+| Linus Pihan | l.pihan@hm.edu | 
+| Una Beganovic | una.beganovic@hm.edu |
