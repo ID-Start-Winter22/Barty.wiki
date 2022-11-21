@@ -9,18 +9,22 @@ Lust auf einen Mojito oder lieber eine Margarita? [😎](https://emojipedia.org/
 
 Egal ob zu Hause oder in einem Bar, er kann echt hilfreich sein. 
 
-# Was kann Barty (nicht) machen? 
+# Warum Barty? 
 
 Du weißt nicht, was du trinken sollst? Keine Sorge, Barty kann dir nach dem Zufallsprinzip einen vorschlagen oder dir empfehlen, was du mit den Zutaten machen kannst, die du zu Hause hast.
 
 Barty kann dich mit neuen Cocktails kennenlernen, die Rezepte von vershiedenen Cocktails anbieten und dich noch zum lächeln bringen. Manche denken er fragt zu viel, aber seine Vorschläge enttäuschen am Ende nicht! 
 
 Aber ein Zauberer ist er auch nicht. Leider kennt er sich nicht mit Google aus und nutzt nur sein eigenes Wissen. [🧠](https://emojipedia.org/brain/) 
-Er sagt, dass er noch Old School ist. Deswegen liebt er nicht, neue Dinge auszuprobieren und alternative Zutaten zu nutzen. 
+Er sagt, er sei noch Old School. Deshalb experimentiert er nicht gerne und empfiehlt auch nicht gerne alternative Zutaten.🚫
+
+Barty ist nicht nur eine gute Person, mit der man ein paar Worte austauschen kann, sondern hilft dir auch, Zeit zu sparen, wenn du unentschlossen bist, und erweitert dein Horizont in der Welt des Trinkens. 🍸
+
 
 # Das Team
 
 ![IMG_1106](https://user-images.githubusercontent.com/116882946/202682981-4b737b6e-d147-4a7c-bb76-107f60e5ceef.PNG)
+
 
 | Name  | E-Mail |
 | ------------- | ------------- |
