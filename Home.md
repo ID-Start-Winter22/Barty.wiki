@@ -5,17 +5,18 @@
 
 Lust auf einen Mojito oder lieber eine Margarita? [😎](https://emojipedia.org/smiling-face-with-sunglasses/) Barty hat alles. Dein persönlicher Barkeeper, der dir fast (!) alle Wünsche erfüllt. Leider kann er sie nicht selbst zubereiten, aber er unterstützt dich dabei, dein Wissen über Cocktails zu erweitern und die große Welt der Cocktails zu erkunden! Mit seiner lockeren Herangehensweise und seinem Witz kann er dich beraten, wie du das perfekte Getränk für dich und deine Freunde zubereiten kannst! 
 
-Du weißt nicht, was du trinken sollst? Keine Sorge, Barty kann dir nach dem Zufallsprinzip einen vorschlagen oder dir empfehlen, was du mit den Zutaten machen kannst, die du zu Hause hast.
-
 <img align="right" width="450" height="300" src="https://user-images.githubusercontent.com/117378935/202910074-a1dddcd6-0223-48e3-8c1e-607e25b08b54.png">
 
 Egal ob zu Hause oder in einem Bar, er kann echt hilfreich sein. 
 
+# Was kann Barty machen? 
 
+Du weißt nicht, was du trinken sollst? Keine Sorge, Barty kann dir nach dem Zufallsprinzip einen vorschlagen oder dir empfehlen, was du mit den Zutaten machen kannst, die du zu Hause hast.
 
+Barty kann dich mit neuen Cocktails kennenlernen, die Rezepte von vershiedenen Cocktails anbieten und dich noch zum lächeln bringen. Manche denken er fragt zu viel, aber seine Vorschläge enttäuschen am Ende nicht! 
 
-
-
+Aber ein Zauberer ist er auch nicht. Leider kennt er sich nicht mit Google aus und nutzt nur sein eigenes Wissen. [🧠](https://emojipedia.org/brain/)
+Er sagt, dass er noch Old School ist. Deswegen liebt er nicht, neue Dinge auszuprobieren und alternative Zutaten zu nutzen. 
 
 # Das Team
 
