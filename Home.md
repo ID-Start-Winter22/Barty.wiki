@@ -15,7 +15,7 @@ Du weißt nicht, was du trinken sollst? Keine Sorge, Barty kann dir nach dem Zuf
 
 Barty kann dich mit neuen Cocktails kennenlernen, die Rezepte von vershiedenen Cocktails anbieten und dich noch zum lächeln bringen. Manche denken er fragt zu viel, aber seine Vorschläge enttäuschen am Ende nicht! 
 
-Aber ein Zauberer ist er auch nicht. Leider kennt er sich nicht mit Google aus und nutzt nur sein eigenes Wissen. [🧠](https://emojipedia.org/brain/)
+Aber ein Zauberer ist er auch nicht. Leider kennt er sich nicht mit Google aus und nutzt nur sein eigenes Wissen. [🧠](https://emojipedia.org/brain/) 
 Er sagt, dass er noch Old School ist. Deswegen liebt er nicht, neue Dinge auszuprobieren und alternative Zutaten zu nutzen. 
 
 # Das Team
