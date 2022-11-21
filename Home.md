@@ -9,7 +9,7 @@ Lust auf einen Mojito oder lieber eine Margarita? [😎](https://emojipedia.org/
 
 Egal ob zu Hause oder in einem Bar, er kann echt hilfreich sein. 
 
-# Was kann Barty machen? 
+# Was kann Barty (nicht) machen? 
 
 Du weißt nicht, was du trinken sollst? Keine Sorge, Barty kann dir nach dem Zufallsprinzip einen vorschlagen oder dir empfehlen, was du mit den Zutaten machen kannst, die du zu Hause hast.
 
