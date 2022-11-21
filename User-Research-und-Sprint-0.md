@@ -61,4 +61,5 @@ Im Rahmen des des User-Researchs haben wir eine [Google Umfrage](https://docs.go
 <img src="https://github.com/ID-Start-Winter22/chat-team-8/blob/d9a54387ddd16c882eb57aeffcf0833b38eafa00/User%20Research/Umfrageergebisse.png" width="900">
 
 ### Synthese
+[Hier](https://miro.com/app/board/uXjVPBPHym0=/?share_link_id=819383556574) befindet sich der Link zum Miro Board
 ### Persona
