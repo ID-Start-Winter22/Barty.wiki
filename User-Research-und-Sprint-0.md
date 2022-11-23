@@ -17,6 +17,7 @@ Im Rahmen des des User-Researchs haben wir eine [Google Umfrage](https://docs.go
 [Hier](https://miro.com/app/board/uXjVPBPHym0=/?share_link_id=819383556574) befindet sich der Link zum Miro Board
 ### Persona
 ![](https://github.com/ID-Start-Winter22/chat-team-8/blob/aea48e17b794bc6d0f6d0dc0276c64a8e8e02337/User%20Research/Persona.png)
+[Hier](https://acrobat.adobe.com/link/track?uri=urn:aaid:scds:US:b32bcfad-1fcb-33e4-9812-36420741ed42) kann man die Persona genauer betrachten
 
 # Konzeptplanung
 ### Ideenfindung (Vom letzen Jahr)
