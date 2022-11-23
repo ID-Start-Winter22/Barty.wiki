@@ -18,8 +18,11 @@ Im Rahmen des des User-Researchs haben wir eine [Google Umfrage](https://docs.go
 ### Persona
 
 # Konzeptplanung
-### Ideenfindung
+### Ideenfindung (Vom letzen Jahr)
+Zur Ideenfindung hatte jedes Gruppenmitglied maximal acht Minuten Zeit. Ziel dieser Brainstorming Übung war es, möglichst viele potentielle Ideen zu sammeln. Das Ergebnis hierbei waren 24 Ideen für einen möglichen Alexa Skill. Anschließend wurde in der Gruppe abgestimmt, welche Idee final umgesetzt werden soll. Dabei hatte jedes Gruppenmitglied drei Stimmen zur Verfügung. Die folgende Abbildung zeigt das Ergebnis dieser Abstimmung.
 Ein Bot der je nach Bedürfnis/Mood/Geschmack Retzepte für alkoholische und nicht alkoholische Getränke anbietet, und tipps zu Zubereitung gibt.
+
+***
 
 **Kriterien:**
 
@@ -64,7 +67,8 @@ Ein Bot der je nach Bedürfnis/Mood/Geschmack Retzepte für alkoholische und nic
 * Schnellere Entscheidungen treffen
 * Antwort auf Inventar begrenzt
 * Unterhaltung
-### Icons und Namengebung
+### Icons und Namengebung (Vom letzten Jahr)
+Zur Namensgebung sind wir ähnlich vorgegangen. Nach einer Auswahl an verschiedenen Namen wurden durch eine Onlinebefragung auf Instagram verschiedene Meinungen einholt. Letztendlich fiel die Wahl auf SkinGuide.
 ### User Research
 ### Chatbotverhalten
 
