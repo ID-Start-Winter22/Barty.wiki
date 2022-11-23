@@ -1,6 +1,9 @@
 # Chatbotverhalten
 ### Storyboard
 ### Charakterbeschreibung des Chatbots
+
+***
+
 # User-Research
 ### Stackholdermap
 <img src="https://github.com/ID-Start-Winter22/chat-team-8/blob/4808d642c72bb8b69f5fa03a3e3adcbca945ed88/User%20Research/Stackholdermap/Stakeholder%20Map.png" width="500">
@@ -18,6 +21,8 @@ Im Rahmen des des User-Researchs haben wir eine [Google Umfrage](https://docs.go
 ### Persona
 ![](https://github.com/ID-Start-Winter22/chat-team-8/blob/aea48e17b794bc6d0f6d0dc0276c64a8e8e02337/User%20Research/Persona.png)
 [Hier](https://acrobat.adobe.com/link/track?uri=urn:aaid:scds:US:b32bcfad-1fcb-33e4-9812-36420741ed42) kann man die Persona genauer betrachten
+
+***
 
 # Konzeptplanung
 ### Ideenfindung (Vom letzen Jahr)
