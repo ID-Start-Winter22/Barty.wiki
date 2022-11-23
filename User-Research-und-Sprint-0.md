@@ -83,4 +83,4 @@ Ein Bot der je nach Bedürfnis/Mood/Geschmack Retzepte für alkoholische und nic
 Zur Namensgebung sind wir ähnlich vorgegangen. Nach einer Auswahl an verschiedenen Namen wurden durch eine Onlinebefragung auf Instagram verschiedene Meinungen einholt. Letztendlich fiel die Wahl auf SkinGuide.
 ### User Research
 ### Chatbotverhalten
-
+### Implementieren des Chatbots
