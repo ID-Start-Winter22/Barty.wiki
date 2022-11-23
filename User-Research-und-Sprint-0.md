@@ -34,8 +34,6 @@ Im Rahmen des des User-Researchs haben wir eine [Google Umfrage](https://docs.go
 Zur Ideenfindung hatte jedes Gruppenmitglied maximal acht Minuten Zeit. Ziel dieser Brainstorming Übung war es, möglichst viele potentielle Ideen zu sammeln. Das Ergebnis hierbei waren 24 Ideen für einen möglichen Alexa Skill. Anschließend wurde in der Gruppe abgestimmt, welche Idee final umgesetzt werden soll. Dabei hatte jedes Gruppenmitglied drei Stimmen zur Verfügung. Die folgende Abbildung zeigt das Ergebnis dieser Abstimmung.
 Ein Bot der je nach Bedürfnis/Mood/Geschmack Retzepte für alkoholische und nicht alkoholische Getränke anbietet, und tipps zu Zubereitung gibt.
 
-***
-
 **Kriterien:**
 
 * Geschmack Erfrischend, Süß, Sauer, Scharf, Fruchtig, Hauptsache Alkohol,
