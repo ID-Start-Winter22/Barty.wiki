@@ -1,9 +1,10 @@
 ## Ideenfindung
 Zur Ideenfindung hatte jedes Gruppenmitglied in Rahmen der Vorlesung Zeit, sich Ideen für Chatbot Anwendungsfälle zu überlegen. Ziel dieser Brainstorming-Übung war es, möglichst viele potenzielle Ideen zu sammeln. Das Ergebnis hierbei waren 15 Ideen für einen möglichen Chatbot. Anschließend haben wir als Gruppe abgestimmt, welche Idee wir umsetzten wollen. Die Entscheidung ist auf einen Chatbot gefallen, welcher einem anhand von gezielten Fragen das perfekte Cocktailrezept vorschlägt. Projektidee: Im Rahmen des Projektmoduls Start wollen wir als Gruppe einen Cocktail Chatbot entwickeln, welcher einem anhand von Fragen wie:
 
-„Auf welche Geschmacksrichtung hast du Lust?“
-„Hast du auf einen bestimmten Basisalkohol Lust?“
-„In welcher Stimmung bist du heute?“
+* „Auf welche Geschmacksrichtung hast du Lust?“
+* „Hast du auf einen bestimmten Basisalkohol Lust?“
+* „In welcher Stimmung bist du heute?“
+
 … schnell den perfekten Cocktail für die Stimmungslage liefert. Dadurch hat man als Nutzer die Gelegenheit, immer neue Rezepte zu testen und mischt nicht immer nur die gleichen Cocktails. Außerdem bekommt man durch das Hinterlegen seiner Bar (vorhandene Zutaten), nur mischbare Cocktails vorgeschlagen, was gleichzeitig die Lebensmittelverschwendung verringert. Der Chatbot kann zwar nicht eigene Rezepte erfinden oder diese aus dem Internetbeziehen, aber er liefert durch die Anbindung an eine ABI ein großes und ausreichendes Spektrum an Rezepten. Der Chatbot kann nicht nur bei einer privaten Feier zum Einsatz kommen, sondern durch seine Anpassbarkeit auch in Bars oder Restaurants. Mit Hilfe des Chatbots wird garantiert jede Party zu einem vollen Erfolg!
 
 ## Icons und Namengebung
