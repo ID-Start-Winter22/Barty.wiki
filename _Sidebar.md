@@ -10,6 +10,7 @@
   * [Logos](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Namensideen-und-Logos#m%C3%B6gliche-logos-f%C3%BCr-den-chatbot)
 * [Chatbotverhalten](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Chatbotverhalten)
   * [Charakterbeschreibung des Chatbots](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Chatbotverhalten#charakterbeschreibung-des-chatbots)
+  * [Dialoggestaltung](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Chatbotverhalten#dialoggestaltung)
   * [Storyboard](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Chatbotverhalten#storyboard)
 * [User Research](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research)
   * [Stakeholdermap](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research#stakeholdermap)
