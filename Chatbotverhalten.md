@@ -14,4 +14,5 @@ Da die Zielgruppe vielfältig ist, muss Bartys Persönlichkeit so sein, dass sie
 
 </details>
 
+## Dialoggestaltung
 ## Storyboard
