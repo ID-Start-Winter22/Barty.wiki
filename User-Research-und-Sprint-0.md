@@ -5,7 +5,7 @@
 ***
 
 # User-Research
-### Stackholdermap
+### Stakeholdermap
 <img src="https://github.com/ID-Start-Winter22/chat-team-8/blob/4808d642c72bb8b69f5fa03a3e3adcbca945ed88/User%20Research/Stackholdermap/Stakeholder%20Map.png" width="500">
 
 ### Interviewleitfaden
