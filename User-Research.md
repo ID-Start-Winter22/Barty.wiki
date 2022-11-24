@@ -14,7 +14,7 @@ Im Rahmen des User-Researchs haben wir eine [Google Umfrage](https://docs.google
 ## Synthese
 [Hier](https://miro.com/app/board/uXjVPBPHym0=/?share_link_id=819383556574) befindet sich der Link zum Miro Board.
 ![](https://github.com/ID-Start-Winter22/chat-team-8/blob/851089436e7e6a4a2844e33e9fdc818410c4d09b/User%20Research/Rezepte.png)
-![](https://github.com/ID-Start-Winter22/chat-team-8/blob/1af1b4bc6705f09fd878440747347467ddde9c6e/User%20Research/Funktionen_Synthese.png)
+![](https://github.com/ID-Start-Winter22/chat-team-8/blob/1645e87dd432756f95bc29dc375e626da01de2bd/User%20Research/Funktionen_Synthese.png)
 
 ## Persona
 ![](https://github.com/ID-Start-Winter22/chat-team-8/blob/aea48e17b794bc6d0f6d0dc0276c64a8e8e02337/User%20Research/Persona.png)
