@@ -1,4 +1,3 @@
-### [Home](https://github.com/ID-Start-Winter22/chat-team-8/wiki)
 ### Sprint 0
 * [Konzeptplanung](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Konzeptplanung)
   * [Ideenfindung](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Konzeptplanung#ideenfindung)
