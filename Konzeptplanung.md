@@ -11,8 +11,8 @@ Im Rahmen des Projektmodul Start wollen wir als Gruppe einen Cocktail Chatbot  e
 ## Icons und Namengebung (Vom letzten Jahr)
 Zur Namensgebung und Icon Auswahl sind wir ähnlich wie bei der Ideenfindung mit Hilfe einer Umfrage vorgegangen. Diese lief aber diesmal über eine Google Umfrage ab, wo jedes Mitglied drei Stimmen zur Verfügung hatte. Letztendlich fiel die Wahl auf den Namen Barty und dieses Icon:
 
-### User Research
+## User Research
 Im Rahmen des User Researchers haben wir eine Google Umfrage, mit 86 Teilnehmener (Stand: 24.11.20222) durchgeführt. Hier können sich die Ergebnisse angeschaut werden. Zusätzlich haben wir drei Personen befragt, die den Altersgruppen, welche sich aus der Google Umfrage herauskristalisiert haben, interviewt. Anhand von den Datenerhebungen des User Research waren wir dann in der Lage eine Synthese und zwei Persona zu erstellen.
 
-### Chatbotverhalten
-### Implementieren des Chatbots
+## Chatbotverhalten
+## Implementieren des Chatbots
