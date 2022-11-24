@@ -12,7 +12,12 @@
 
 ## Mögliche Logos 
 ### Tatjana 
-<img src="https://github.com/ID-Start-Winter22/chat-team-8/blob/main/chatbot-icons/Tatjana/Logo_cocktailbot_T.Y..png" width="400">
+<img src="https://github.com/ID-Start-Winter22/chat-team-8/blob/ff20162c068343b546a760f84209631126ec39d9/chatbot-icons/Tatjana/cute_bot.png" width="195">
+<img src="https://github.com/ID-Start-Winter22/chat-team-8/blob/ff20162c068343b546a760f84209631126ec39d9/chatbot-icons/Tatjana/drunk_bot.png" width="195">
+<img src="https://github.com/ID-Start-Winter22/chat-team-8/blob/ff20162c068343b546a760f84209631126ec39d9/chatbot-icons/Tatjana/smile_bot_cocktail.png" width="195">
+<img src="https://github.com/ID-Start-Winter22/chat-team-8/blob/ff20162c068343b546a760f84209631126ec39d9/chatbot-icons/Tatjana/cute_bot_cocktail.png" width="195">
+<img src="https://github.com/ID-Start-Winter22/chat-team-8/blob/ff20162c068343b546a760f84209631126ec39d9/chatbot-icons/Tatjana/drunk_bot_cocktail.png" width="195">
+<img src="https://github.com/ID-Start-Winter22/chat-team-8/blob/ff20162c068343b546a760f84209631126ec39d9/chatbot-icons/Tatjana/laughing_bot_cocktail.png" width="195">
 
 ### Una
 <img src="https://github.com/ID-Start-Winter22/chat-team-8/blob/main/chatbot-icons/Una/ub-icon-1.png" width="400">
