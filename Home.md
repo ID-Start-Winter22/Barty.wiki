@@ -1,5 +1,4 @@
-# NICHT FINAL SORRY LEUTE ICH MACH ES BESSER KUSS UNA <3 
-![BannerPrototype](https://user-images.githubusercontent.com/117378935/202908932-78169d53-4565-4252-880a-a3b686f88b89.png)
+![BannerPrototypeFinal](https://user-images.githubusercontent.com/117378935/203859367-5ef01f67-8feb-4117-b057-820749030a9e.png)
 
 # Barty sagt "Hi!" 👋🍹
 
