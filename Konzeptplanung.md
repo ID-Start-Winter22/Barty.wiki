@@ -8,6 +8,8 @@ Zur Ideenfindung hatte jedes Gruppenmitglied in Rahmen der Vorlesung Zeit, sich 
 … schnell den perfekten Cocktail für die Stimmungslage liefert. Dadurch hat man als Nutzer die Gelegenheit, immer neue Rezepte zu testen und mischt nicht immer nur die gleichen Cocktails. Außerdem bekommt man durch das Hinterlegen seiner Bar (vorhandene Zutaten), nur mischbare Cocktails vorgeschlagen, was gleichzeitig die Lebensmittelverschwendung verringert. Der Chatbot kann zwar nicht eigene Rezepte erfinden oder diese aus dem Internetbeziehen, aber er liefert durch die Anbindung an eine ABI ein großes und ausreichendes Spektrum an Rezepten. Der Chatbot kann nicht nur bei einer privaten Feier zum Einsatz kommen, sondern durch seine Anpassbarkeit auch in Bars oder Restaurants. Mit Hilfe des Chatbots wird garantiert jede Party zu einem vollen Erfolg!
 
 ## Icons und Namengebung
+<img align="right" width="300" src="https://github.com/ID-Start-Winter22/chat-team-8/blob/204ae7eee6934dc24cd9552406cfe7935335f1c6/chatbot-icons/Una/ub-icon-1.png">
+
 Zur Namensgebung und Icon Auswahl sind wir ähnlich wie bei der Ideenfindung mithilfe einer Umfrage vorgegangen. Diese lief aber diesmal über eine Google Umfrage ab, wo jedes Mitglied drei Stimmen zur Verfügung hatte. Letztendlich fiel die Wahl auf den Namen Barty und dieses Icon:
 ![](https://github.com/ID-Start-Winter22/chat-team-8/blob/204ae7eee6934dc24cd9552406cfe7935335f1c6/User%20Research/Icon-Name.png)
 
