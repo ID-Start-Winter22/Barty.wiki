@@ -1,4 +1,4 @@
-## Mögliche Namensideen für den Chatbot
+## Mögliche Namensideen
 * Barty
 * Drinkster
 * Onshake
@@ -10,7 +10,7 @@
 
 
 
-## Mögliche Logos für den Chatbot
+## Mögliche Logos 
 <img src="https://github.com/ID-Start-Winter22/chat-team-8/blob/main/chatbot-icons/Tatjana/Logo_cocktailbot_T.Y..png" width="900">
 <img src="https://github.com/ID-Start-Winter22/chat-team-8/blob/main/chatbot-icons/Una/ub-icon-1.png" width="900">
 <img src="https://github.com/ID-Start-Winter22/chat-team-8/blob/main/chatbot-icons/Una/ub-icon-1-b.png" width="900">
