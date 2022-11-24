@@ -12,10 +12,10 @@ Im Rahmen des User-Researchs haben wir eine [Google Umfrage](https://docs.google
 <img src="https://github.com/ID-Start-Winter22/chat-team-8/blob/d9a54387ddd16c882eb57aeffcf0833b38eafa00/User%20Research/Umfrageergebisse.png" width="900">
 
 ## Synthese
-[Hier](https://miro.com/app/board/uXjVPBPHym0=/?share_link_id=819383556574) befindet sich der Link zum Miro Board
+[Hier](https://miro.com/app/board/uXjVPBPHym0=/?share_link_id=819383556574) befindet sich der Link zum Miro Board.
 ![](https://github.com/ID-Start-Winter22/chat-team-8/blob/851089436e7e6a4a2844e33e9fdc818410c4d09b/User%20Research/Rezepte.png)
 ![](https://github.com/ID-Start-Winter22/chat-team-8/blob/1af1b4bc6705f09fd878440747347467ddde9c6e/User%20Research/Funktionen_Synthese.png)
 
 ## Persona
-[Hier](https://acrobat.adobe.com/link/track?uri=urn:aaid:scds:US:b32bcfad-1fcb-33e4-9812-36420741ed42) kann man die Persona genauer betrachten
 ![](https://github.com/ID-Start-Winter22/chat-team-8/blob/aea48e17b794bc6d0f6d0dc0276c64a8e8e02337/User%20Research/Persona.png)
+[Hier](https://acrobat.adobe.com/link/track?uri=urn:aaid:scds:US:b32bcfad-1fcb-33e4-9812-36420741ed42) kann man die Persona größer betrachten.
