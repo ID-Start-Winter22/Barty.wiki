@@ -1,9 +1,18 @@
+### [Home](https://github.com/ID-Start-Winter22/chat-team-8/wiki)
 ### Sprint 0
-
 * [Konzeptplanung](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Konzeptplanung)
   * [Ideenfindung](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Konzeptplanung#ideenfindung)
   * [Icons und Namengebung](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Konzeptplanung#icons-und-namengebung)
   * [User Research](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Konzeptplanung#user-research)
   * [Chatbotverhalten](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Konzeptplanung#chatbotverhalten)
   * [Implementieren des Chatbots](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Konzeptplanung#implementieren-des-chatbots)
-* Getting Started
+* [Chatbotverhalten](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Chatbotverhalten)
+  * [Charakterbeschreibung des Chatbots](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Chatbotverhalten#charakterbeschreibung-des-chatbots)
+  * [Storyboard](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Chatbotverhalten#storyboard)
+* [User Research](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research)
+  * [Stakeholdermap](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research#stakeholdermap)
+  * [Interviewleitfaden](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research#interviewleitfaden)
+  * [Interviewergebnisse](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research#interviewergebnisse)
+  * [Umfrageergebnisse](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research#umfrageergebnisse)
+  * [Synthese](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research#synthese)
+  * [Persona](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research#persona)
