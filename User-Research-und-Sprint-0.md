@@ -19,7 +19,7 @@ Im Rahmen des des User-Researchs haben wir eine [Google Umfrage](https://docs.go
 ### Synthese
 [Hier](https://miro.com/app/board/uXjVPBPHym0=/?share_link_id=819383556574) befindet sich der Link zum Miro Board
 
-![](https://github.com/ID-Start-Winter22/chat-team-8/blob/cb4727d08eecf94835db4146ea7bb374a8c37f1a/User%20Research/Cocktail%20Ideen.png)
+![](https://github.com/ID-Start-Winter22/chat-team-8/blob/851089436e7e6a4a2844e33e9fdc818410c4d09b/User%20Research/Rezepte.png)
 
 ![](https://github.com/ID-Start-Winter22/chat-team-8/blob/1af1b4bc6705f09fd878440747347467ddde9c6e/User%20Research/Funktionen_Synthese.png)
 
