@@ -31,3 +31,5 @@ Barty ist nicht nur eine gute Person, mit der man ein paar Worte austauschen kan
 | Tatjana Yauseyenka  | t.yauseyenka@hm.edu  |
 | Linus Pihan | l.pihan@hm.edu | 
 | Una Beganovic | una.beganovic@hm.edu |
+
+Wir sind Informatik und Design Studenten im ersten Semester, an der Hochschule München. Wir sollen im Rahmen des Projektmoduls Start, einen lauffähigen Chatbot entwickeln.
