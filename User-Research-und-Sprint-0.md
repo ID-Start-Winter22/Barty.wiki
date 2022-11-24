@@ -33,54 +33,20 @@ Im Rahmen des des User-Researchs haben wir eine [Google Umfrage](https://docs.go
 
 # Konzeptplanung
 ### Ideenfindung (Vom letzen Jahr)
-Zur Ideenfindung hatte jedes Gruppenmitglied maximal acht Minuten Zeit. Ziel dieser Brainstorming Übung war es, möglichst viele potentielle Ideen zu sammeln. Das Ergebnis hierbei waren 24 Ideen für einen möglichen Alexa Skill. Anschließend wurde in der Gruppe abgestimmt, welche Idee final umgesetzt werden soll. Dabei hatte jedes Gruppenmitglied drei Stimmen zur Verfügung. Die folgende Abbildung zeigt das Ergebnis dieser Abstimmung.
-Ein Bot der je nach Bedürfnis/Mood/Geschmack Retzepte für alkoholische und nicht alkoholische Getränke anbietet, und tipps zu Zubereitung gibt.
+Zur Ideenfindung hatte jedes Gruppenmitglied in Rahmen der Vorlesung Zeit, sich Ideen für Chatbot Anwendungsfälle zu überlegen. Ziel dieser Brainstorming Übung war es, möglichst viele potenzielle Ideen zu sammeln. Das Ergebnis hierbei waren 15 Ideen für einen möglichen Chatbot. Anschließend haben wir als Gruppe abgestimmt, welche Idee wir umsetzten wollen. Die Entscheidung ist auf einen Chatbot gefallen, welcher einem anhand von gezielten Fragen das perfekte Cocktailrezept vorschlägt.
+Projektidee:
+Im Rahmen des Projektmodul Start wollen wir als Gruppe einen Cocktail Chatbot  entwickeln, welcher einem anhand von Fragen wie:
+-	„Auf welche Geschmacksrichtung hast du Lust?“
+-	„Hast du auf einen bestimmten Basisalkohol Lust?“
+-	„In welcher Stimmung bist du heute?“
 
-**Kriterien:**
+… schnell den perfekten Cocktail für die Stimmungslage liefert. Dadurch hat man als Nutzer die Gelegenheit, immer neue Rezepte zu testen und mischt nicht immer nur die gleichen Cocktails. Außerdem bekommt man durch das hinterlegen seiner Bar (vorhandene Zutaten), nur mischbare Cocktails vorgeschlagen, was gleichzeitig die Lebensmittelverschwendung verringert. Der Chatbot kann zwar nicht eigene Rezepte erfinden oder diese aus dem Internetbeziehen, aber er liefert durch die Anbindung an eine ABI ein großes und ausreichendes Spektrum an Rezepten. Der Chatbot kann nicht nur bei einer privaten Feier zum Einsatz kommen, sondern durch seine Anpassbarkeit auch in Bars oder Restaurants Mit Hilfe des Chatbots wir garantiert jede Party zu einem vollen Erfolg
 
-* Geschmack Erfrischend, Süß, Sauer, Scharf, Fruchtig, Hauptsache Alkohol,
-* Musst du wach bleiben
-* Hast du einen Shaker
-* Wie Dicht bist du
-* Musst du morgen was schaffen
-  => Der Perfekte Cocktail für die Aktuelle situation
-
-**Wo kann man es verwenden:**
-* Hausparty
-* Onlinegetränkekarte von Bar (Verknüpfen)
-* Bestellautomat Bar
-* Privat
-
-**Was kann der Chatbot:**
-* Anfangs Auswahlmenü
-* Fragen zum gewünschten Geschmack / Stärke / Art
-* Cocktail oder Mocktail
-* Fragen zum vorhandene Inventar / Zutaten
-* Fragen zum Anlass
-* Einfachheit des Getränks
-* Eventuelles Garnish
-* Betrunkenheits Test
-* Rezepte (Schritt für Schritt Anleitung)
-* Auswahl mit Bildern
-* Vorlieben / Allergien von Benutzern speichern
-* Grafisch den Füllstand darstellen
-* Eigenes Inventar anlegen (Liste / Neue Zutaten hinzufügen)
-* Zufälliges Getränk
-* Nach bestimmten Cocktail fragen
-
-**Was kann er nicht (Umfang des Chatbots):**
-* Neue Rezepte erfinden
-* Rezepte aus dem Internet beziehen
-* Alternative Zutatenvorschläge
-
-**Warum will ich den Chatbot als Nutzer:in verwenden / Hypothese:**
-* Einfacher Rezepte finden -> Zeit sparen
-* Neue Sachen ausprobieren -> Horizont erweitern
-* Schnellere Entscheidungen treffen
-* Antwort auf Inventar begrenzt
-* Unterhaltung
 ### Icons und Namengebung (Vom letzten Jahr)
-Zur Namensgebung sind wir ähnlich vorgegangen. Nach einer Auswahl an verschiedenen Namen wurden durch eine Onlinebefragung auf Instagram verschiedene Meinungen einholt. Letztendlich fiel die Wahl auf SkinGuide.
+Zur Namensgebung und Icon Auswahl sind wir ähnlich wie bei der Ideenfindung mit Hilfe einer Umfrage vorgegangen. Diese lief aber diesmal über eine Google Umfrage ab, wo jedes Mitglied drei Stimmen zur Verfügung hatte. Letztendlich fiel die Wahl auf den Namen Barty und dieses Icon:
+
 ### User Research
+Im Rahmen des User Researchers haben wir eine Google Umfrage, mit 86 Teilnehmener (Stand: 24.11.20222) durchgeführt. Hier können sich die Ergebnisse angeschaut werden. Zusätzlich haben wir drei Personen befragt, die den Altersgruppen, welche sich aus der Google Umfrage herauskristalisiert haben, interviewt. Anhand von den Datenerhebungen des User Research waren wir dann in der Lage eine Synthese und zwei Persona zu erstellen.
+
 ### Chatbotverhalten
 ### Implementieren des Chatbots
