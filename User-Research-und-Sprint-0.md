@@ -1,11 +1,11 @@
 # Chatbotverhalten
+### Charakterbeschreibung des Chatbots
+
 ### Storyboard
 
 ***
 
 # User-Research
-### Charakterbeschreibung des Chatbots
-![WhatsApp Image 2022-11-22 at 5 41 09 PM (1)](https://user-images.githubusercontent.com/117378935/203794768-922d77bc-94cb-4d9d-8231-a422c2966ecf.jpeg)
 
 ### Stakeholdermap
 <img src="https://github.com/ID-Start-Winter22/chat-team-8/blob/4808d642c72bb8b69f5fa03a3e3adcbca945ed88/User%20Research/Stackholdermap/Stakeholder%20Map.png" width="500">
