@@ -14,5 +14,5 @@ Da die Zielgruppe vielfältig ist, muss Bartys Persönlichkeit so sein, dass sie
 
 </details>
 
-## Dialoggestaltung
 ## Storyboard
+![](https://github.com/ID-Start-Winter22/chat-team-8/blob/12b754be6cfd0d5bdee120709e755d60511c6d8f/User%20Research/Stotyboard.png)
