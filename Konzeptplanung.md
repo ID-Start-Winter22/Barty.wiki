@@ -13,4 +13,4 @@ Zur Namensgebung und Icon Auswahl sind wir ähnlich wie bei der Ideenfindung mit
 ![](https://github.com/ID-Start-Winter22/chat-team-8/blob/204ae7eee6934dc24cd9552406cfe7935335f1c6/User%20Research/Icon-Name.png)
 
 ## User Research
-Im Rahmen des User-Researchs haben wir eine [Google Umfrage](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research#umfrageergebnisse), mit 86 Teilnehmer (Stand: 24.11.20222) durchgeführt. Zusätzlich haben wir drei Personen befragt, die den Altersgruppen, welche sich aus der Google Umfrage herauskristallisiert haben, interviewt. Anhand von den Datenerhebungen des User-Research waren wir dann in der Lage eine Synthese und zwei Personas zu erstellen.
+Im Rahmen des User-Researchs haben wir eine [Google Umfrage](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research#umfrageergebnisse), mit 86 Teilnehmer (Stand: 24.11.20222) durchgeführt. Außerdem haben wir drei Personen befragt, die den Altersgruppen entsprachen, die sich in der Google-Umfrage herauskristallisiert haben. Anhand von den Datenerhebungen des User-Research waren wir dann in der Lage eine Synthese und zwei Personas zu erstellen.
