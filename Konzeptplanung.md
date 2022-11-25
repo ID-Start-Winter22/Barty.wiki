@@ -15,6 +15,3 @@ Zur Namensgebung und Icon Auswahl sind wir ähnlich wie bei der Ideenfindung mit
 
 ## User Research
 Im Rahmen des User-Researchs haben wir eine [Google Umfrage](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research#umfrageergebnisse), mit 86 Teilnehmer (Stand: 24.11.20222) durchgeführt. Zusätzlich haben wir drei Personen befragt, die den Altersgruppen, welche sich aus der Google Umfrage herauskristallisiert haben, interviewt. Anhand von den Datenerhebungen des User-Research waren wir dann in der Lage eine Synthese und zwei Personas zu erstellen.
-
-## Chatbotverhalten
-## Implementieren des Chatbots
