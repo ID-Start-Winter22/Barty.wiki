@@ -10,6 +10,7 @@
   * [Charakterbeschreibung des Chatbots](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Chatbotverhalten#charakterbeschreibung-des-chatbots)
   * [Storyboard](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Chatbotverhalten#storyboard)
 * [User Research](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research)
+  * [Problembeschreibung und Projektziel](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research#problembeschreibung-und-projektziel)
   * [Stakeholdermap](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research#stakeholdermap)
   * [Interviewleitfaden](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research#interviewleitfaden)
   * [Interviewergebnisse](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research#interviewergebnisse)
