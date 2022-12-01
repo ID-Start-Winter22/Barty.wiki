@@ -17,3 +17,10 @@
   * [Umfrageergebnisse](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research#umfrageergebnisse)
   * [Synthese](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research#synthese)
   * [Persona](https://github.com/ID-Start-Winter22/chat-team-8/wiki/User-Research#persona)
+
+
+### Sprint 1
+* [Look & Feel]()
+* [Geschichte]()
+* [Dialog]()
+* [Blätter]()
