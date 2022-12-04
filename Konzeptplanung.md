@@ -1,4 +1,3 @@
-## Präsentation
 [Hier](https://github.com/ID-Start-Winter22/chat-team-8/blob/0f10249910fc807b51a89c4f82748e81039a433c/Sprint%20Review%200.pptx) finden Sie die Präsentation zu Sprint 1
 
 ## Ideenfindung
