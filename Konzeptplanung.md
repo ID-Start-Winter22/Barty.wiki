@@ -1,4 +1,4 @@
-[Hier](https://github.com/ID-Start-Winter22/chat-team-8/blob/0f10249910fc807b51a89c4f82748e81039a433c/Sprint%20Review%200.pptx) finden Sie die Präsentation zu Sprint 0
+[Hier](https://github.com/ID-Start-Winter22/chat-team-8/blob/0f10249910fc807b51a89c4f82748e81039a433c/Sprint%20Review%200.pptx) finden Sie den Sprint Review zu Sprint 0
 
 ## Ideenfindung
 Zur Ideenfindung hatte jedes Gruppenmitglied in Rahmen der Vorlesung Zeit, sich Ideen für Chatbot Anwendungsfälle zu überlegen. Ziel dieser [Brainstorming-Übung](https://github.com/ID-Start-Winter22/chat-team-8/blob/9c67b288b8d5790e32358d4104c23f79d27d4618/User%20Research/Projektidee.jpg) war es, möglichst viele potenzielle Ideen zu sammeln. Das Ergebnis hierbei waren 15 Ideen für einen möglichen Chatbot. Anschließend haben wir als Gruppe abgestimmt, welche Idee wir umsetzten wollen. Die Entscheidung ist auf einen Chatbot gefallen, welcher einem anhand von gezielten Fragen das perfekte Cocktailrezept vorschlägt. Projektidee: Im Rahmen des Projektmoduls Start wollen wir als Gruppe einen Cocktail Chatbot entwickeln, welcher einem anhand von Fragen wie:
