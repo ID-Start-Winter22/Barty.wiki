@@ -20,7 +20,6 @@
 
 
 ### Sprint 1
-* [Look & Feel]()
+* [Look & Feel](https://github.com/ID-Start-Winter22/Barty/wiki/Look-&-Feel)
 * [Geschichte](https://github.com/ID-Start-Winter22/Barty/wiki/Geschichte)
-* [Dialog]()
-* [Blätter]()
+* [Dialog](https://github.com/ID-Start-Winter22/Barty/wiki/Dialoggestaltung)
