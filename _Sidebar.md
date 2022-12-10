@@ -21,6 +21,6 @@
 
 ### Sprint 1
 * [Look & Feel]()
-* [Geschichte]()
+* [Geschichte](https://github.com/ID-Start-Winter22/Barty/wiki/Geschichte)
 * [Dialog]()
 * [Blätter]()
