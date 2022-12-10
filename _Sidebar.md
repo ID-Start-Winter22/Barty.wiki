@@ -1,6 +1,3 @@
-### Sprint Review
-* [Sprint 0]()
-* [Sprint 1]()
 ### Sprint 0
 * [Konzeptplanung](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Konzeptplanung)
   * [Ideenfindung](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Konzeptplanung#ideenfindung)
