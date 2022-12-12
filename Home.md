@@ -32,4 +32,4 @@ Barty ist nicht nur eine gute Person, mit der man ein paar Worte austauschen kan
 | Linus Pihan | l.pihan@hm.edu | 
 | Una Beganovic | una.beganovic@hm.edu |
 
-Wir sind Informatik und Design Studenten im ersten Semester, an der Hochschule München. Wir sollen im Rahmen des Projektmoduls Start, einen lauffähigen Chatbot entwickeln.
+Wir sind Informatik und Design Studenten im ersten Semester, an der Hochschule München. Im Rahmen des Projektmoduls Start, sollen wir einen lauffähigen Chatbot konzipieren und entwickeln. Hierbei gibt es keine Einschränkungen im Anwendungsbereich des Bots.
