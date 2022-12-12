@@ -22,7 +22,7 @@ Barty ist nicht nur eine gute Person, mit der man ein paar Worte austauschen kan
 
 # Das Team
 
-![IMG_1106](https://user-images.githubusercontent.com/116882946/202682981-4b737b6e-d147-4a7c-bb76-107f60e5ceef.PNG)
+![](https://github.com/ID-Start-Winter22/Barty/blob/585be4e7122356287ccfc0422b46c3ceb96057ef/User%20Research/Team.png)
 
 
 | Name  | E-Mail |
