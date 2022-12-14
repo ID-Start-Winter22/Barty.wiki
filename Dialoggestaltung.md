@@ -10,6 +10,6 @@ Bei einer Fehlermeldung wird Barty folgendes sagen: "Es tut mir leid, ich habe e
 ### Visuelle Elemente 
 Barty gibt immer bei der Freigabe des Cocktails ein Bild vom Cocktail mit.
 
-<img width="722" alt="Screenshot 2022-12-14 121315" src="https://user-images.githubusercontent.com/116882946/207581264-d4174465-e652-43cb-b161-80dcba34dcba.png">
 <img width="711" alt="Screenshot 2022-12-14 121058" src="https://user-images.githubusercontent.com/116882946/207581283-a492a5a1-e99a-4e37-b1dc-3a33f51bba51.png">
+<img width="722" alt="Screenshot 2022-12-14 121315" src="https://user-images.githubusercontent.com/116882946/207581264-d4174465-e652-43cb-b161-80dcba34dcba.png">
 
