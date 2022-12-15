@@ -11,7 +11,7 @@ Da unsere About Page noch das Standarddesign hatte, haben wir uns dazu entschied
 ## Issue: Spint Review
 https://github.com/ID-Start-Winter22/Barty/issues/39
 
--
+Für dieses Issue hat Julia zusammen mit dem Team alles organisatorisches Besprochen und eine PowerPoint zu den Abgaben im Themenbereich Design erstellt.
 
 
 ## Issue: Iterieren des Chatbots
@@ -32,7 +32,6 @@ Dazu entschieden wir uns ihn nicht von Anfang an, als einen gesprächigen, von M
 https://github.com/ID-Start-Winter22/Barty/issues/27
 https://github.com/ID-Start-Winter22/Barty/issues/26
 
--
 
 ## Issue: Dialog Verlauf
 Barty ist sehr gesprächig und kontaktfreudig. Es musste wirken, als ob man mit einem Freund redet
