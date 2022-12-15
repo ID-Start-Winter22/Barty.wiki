@@ -1,1 +1,1 @@
-[Hier](https://github.com/ID-Start-Winter22/Barty/blob/aba3adcfa3a7b3230a553b0b693b6ca65361f9b8/Sprint%20Review%200.pptx) finden Sie den Sprint Review zu Sprint 0
+[Hier](https://github.com/ID-Start-Winter22/Barty/blob/aba3adcfa3a7b3230a553b0b693b6ca65361f9b8/Sprint%20Review%200.pptx) finden Sie den Sprint Review zu Sprint 1
