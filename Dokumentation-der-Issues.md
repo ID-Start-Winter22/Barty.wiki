@@ -1,12 +1,13 @@
 ## Issue: Team
 Dies ist kein offizielles Issue, doch ein Problem, was wir am Anfang hatten, was wir super behoben haben.
-Am Anfang des Sprint 0 waren wir stark aufgeteilt in die Designer und in die Technicker.
-Als Lösung haben wir uns entschieden, dass jeder etwas von allem macht. Weshalb wir uns zusammen treffen um den Code zu verstehen und auch versuchen gemeinsam zu schreiben. Dazu teilen wir unsere Aufgabe besser ein.
+Am Anfang des Sprint 0 waren wir stark aufgeteilt in die Designer und in die Techniker.
+Als Lösung haben wir uns entschieden, dass jeder etwas von allem macht. Weshalb wir uns zusammen treffen, um den Code zu verstehen und auch versuchen gemeinsam zu schreiben. Dazu teilen wir unsere Aufgabe besser ein.
 
 ## Issue: About page
 https://github.com/ID-Start-Winter22/Barty/issues/19
 
--
+Da unsere About Page noch das Standarddesign hatte, haben wir uns dazu entschieden diese an Barty und unser Projekt anzupassen.
+
 ## Issue: Spint Review
 https://github.com/ID-Start-Winter22/Barty/issues/39
 
@@ -14,9 +15,9 @@ https://github.com/ID-Start-Winter22/Barty/issues/39
 
 
 ## Issue: Iterieren des Chatbots
-Der Design bei Barty, war zu detailliert:
-- Design wurde versucht zu minimalisieren und mit Farben wurde rum gespielt
-- Weitere Namensideen genannt: Blieb aber beim selbem
+Das Design bei Barty, war zu detailliert:
+- Design wurde versucht zu minimalisieren und mit Farben wurde herumgespielt
+- Weitere Namensideen genannt: Haben uns aber für das selber wie davor entschieden
 <img src="https://user-images.githubusercontent.com/117378935/206927643-cce8ebca-b6ab-4d80-b1ef-13011b148924.png" width="100">
 <img src="https://user-images.githubusercontent.com/117378935/206927642-652d2209-748f-4f4e-86cf-5e1d7496022c.png" width="130">
 <img src="https://user-images.githubusercontent.com/117378935/206927858-785df805-27ce-40d0-839f-180496655be0.png" width="170">
@@ -25,7 +26,7 @@ Der Design bei Barty, war zu detailliert:
 https://github.com/ID-Start-Winter22/Barty/issues/25
 
 Barty ist außergewöhnlich und so sollte es auch seine Geschichte sein.
-Dazu entschieden wir uns ihn nicht von Anfang an als einen gesprächigen von Menschen umringten Typen darzustellen und wickelten es in die Geschichte ein. Er startet sogar als genauer Gegenteil und verwandelt sich weiter zu dem was er ist, nämlich Barty, als er seine Leidenschaft für das mixen entdeckte. Dies soll auch andere helfen, die seine Geschichte lesen und macht ihn allgemein viel sympathischer.
+Dazu entschieden wir uns ihn nicht von Anfang an, als einen gesprächigen, von Menschen umringten Typen darzustellen und wickelten es in die Geschichte ein. Er startet sogar als genauer Gegenteil und verwandelt sich weiter zu dem, was er ist, nämlich Barty, als er seine Leidenschaft für das Mixen entdeckte. Dies soll auch andere helfen, die seine Geschichte lesen und macht ihn allgemein viel sympathischer.
 
 ## Issue:  Conversation Design Canvas und MVA
 https://github.com/ID-Start-Winter22/Barty/issues/27
@@ -38,16 +39,16 @@ Barty ist sehr gesprächig und kontaktfreudig. Es musste wirken, als ob man mit 
 - Verwendung von Umgangssprache
 - Reaktionen zu dem Gesagten des Benutzers
 - Verwendung von Emojis
-- Lockerer Gesprächaufbau
-Das Darstellen des Dialoges viel uns schwierig, da wir keinen linearen Chatverlauf haben und bei uns sehr viel verschachtelt war
+- Lockerer Gesprächsaufbau
+Das Darstellen des Dialoges fiel uns schwierig, da wir keinen linearen Chatverlauf haben und bei uns sehr viel verschachtelt war
 - Verwendung von Voiceflow für die Darstellung
 - Text wurde eingegrenzt
 
 ## Issue: JSONS mit Cocktails
 https://github.com/ID-Start-Winter22/Barty/issues/31
 
-Problem: Die API die wir implementieren wollten, hatte nicht die wichtigsten Informationen, die wir für unseren Chatbot benötigten. So gab es keine Geschmacksrichtungen und deutsche Überstzungen für Zutaten und Zubereitung. 
-Lösung: Deshalb hat Linus vorgeschlagen, dass wir die API nicht verwenden und einen JSON File mit allen wichtigen Informationen schreiben. Diese hat Julia dann erstellt und gab dann die zusätzliche Information noch an. Am nächsten Tag hat Una, die JSONS noch verkürzt und entfernte unötige Informationen. Unten wird nur ein Beispiel aufgezeigt.
+Problem: Die API, die wir implementieren wollten, hatte nicht die wichtigsten Informationen, die wir für unseren Chatbot benötigten. So gab es keine Geschmacksrichtungen und deutsche Übersetzungen für Zutaten und Zubereitung.
+Lösung: Deshalb hat Linus vorgeschlagen, dass wir die API nicht verwenden und einen JSON File mit allen wichtigen Informationen schreiben. Diese hat Julia dann erstellt und gab dann die zusätzliche Information noch an. Am nächsten Tag hat Una, die JSONS noch verkürzt und entfernte unnötige Informationen. Unten wird nur ein Beispiel aufgezeigt.
 ```json
 "Banana Milk Shake": {
             "idDrink": "12654",
@@ -79,7 +80,7 @@ Lösung: Deshalb hat Linus vorgeschlagen, dass wir die API nicht verwenden und e
 
 ## Issue: Stories
 Problem: Bei den Stories kam das Problem auf, dass wir viele Stories haben, die aber ähnlich ablaufen. Da zu viele Stories das Projekt verlangsamen, mussten wir uns was ausdenken
-Lösung: Wir haben noch keine endgültige Lösung gefunden und werden versuchen unseren Code bei Sprint 2 zu verbessern. Momentan hat Tatjana versucht diese Stories noch getrennt aufzuschreiben und hat es mit Checkpoints versucht zu verkürzen. Im weiteren verlauf schaut es sich Tatjana mit Linus genauer an.
+Lösung: Wir haben noch keine endgültige Lösung gefunden und werden versuchen unseren Code bei Sprint 2 zu verbessern. Momentan hat Tatjana versucht diese Stories noch getrennt aufzuschreiben und hat es mit Checkpoints versucht zu verkürzen. Im weiteren Verlauf schaut es sich Tatjana mit Linus genauer an.
 ```yml
 - story: random-recipe
   steps:
@@ -93,7 +94,7 @@ Lösung: Wir haben noch keine endgültige Lösung gefunden und werden versuchen 
 ```
 
 ## Issue: Dialoge des Chatbots
-Die Dialoge, die Barty ausspucken sollte hat Tatjana bei der Domain aufgeschrieben.
+Die Dialoge, die Barty ausspucken sollte, hat Tatjana bei der Domain aufgeschrieben.
 ```yml
 utter_random_recipe:
 - "Okay. Also mach dich bereit. \n
@@ -104,7 +105,7 @@ utter_get_cocktail_name:
         Na dann, sag was du möchtest."
 ```
 ## Issue: NLU
-Die verschieden Varianten hat Tatjana in nlu.yml eingetragen. Um herauszufinden was man Eingeben konnte, hat sie mit den Dialogen, die sie davor bei Voiceflow erstellte auch einen kleinen Demo Chatbot auf der Seite trainiert und gab diesen in die Hand unserer Kommilitonen um herauszufinden, was sie häufig eingaben und übernahm diese.
+Die verschiedenen Varianten hat Tatjana in nlu.yml eingetragen. Um herauszufinden, was man eingeben konnte, hat sie mit den Dialogen, die sie davor bei Voiceflow erstellte auch einen kleinen Demo-Chatbot auf der Seite trainiert und gab diesen in die Hand unserer Kommilitonen, um herauszufinden, was sie häufig eingaben und übernahm diese.
 ```yml
 - intent: with
   examples: |
@@ -125,7 +126,7 @@ Die verschieden Varianten hat Tatjana in nlu.yml eingetragen. Um herauszufinden 
 
 ## Issue: Actions
 Bei den Actions gab es mehrere Probleme:
-1. Mussten wir nach einen bestimmten Cocktail Filtern 
+1. Mussten wir nach einem bestimmten Cocktail filtern
 Um dies zu machen, verwandelte Una die JSONS in ein Dictionary, um die dann zu filtrieren.
 ```python
 from typing import Any, Dict, Text, List 
