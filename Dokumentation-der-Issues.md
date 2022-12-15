@@ -1,4 +1,20 @@
 # Dokumenation der Issues
+
+## Issue: Team
+Dies ist kein offizielles Issue, doch ein Problem, was wir am Anfang hatten, was wir super behoben haben.
+Am Anfang des Sprint 0 waren wir stark aufgeteilt in die Designer und in die Technicker.
+Als Lösung haben wir uns entschieden, dass jeder etwas von allem macht. Weshalb wir uns zusammen treffen um den Code zu verstehen und auch versuchen gemeinsam zu schreiben. Dazu teilen wir unsere Aufgabe besser ein.
+
+## Issue: About page
+https://github.com/ID-Start-Winter22/Barty/issues/19
+
+-
+## Issue: Spint Review
+https://github.com/ID-Start-Winter22/Barty/issues/39
+
+-
+
+
 ## Issue: Iterieren des Chatbots
 Der Design bei Barty, war zu detailliert:
 - Design wurde versucht zu minimalisieren und mit Farben wurde rum gespielt
@@ -8,8 +24,16 @@ Der Design bei Barty, war zu detailliert:
 <img src="https://user-images.githubusercontent.com/117378935/206927858-785df805-27ce-40d0-839f-180496655be0.png" width="170">
 
 ## Issue: Geschichte zu Barty
+https://github.com/ID-Start-Winter22/Barty/issues/25
+
 Barty ist außergewöhnlich und so sollte es auch seine Geschichte sein.
 Dazu entschieden wir uns ihn nicht von Anfang an als einen gesprächigen von Menschen umringten Typen darzustellen und wickelten es in die Geschichte ein. Er startet sogar als genauer Gegenteil und verwandelt sich weiter zu dem was er ist, nämlich Barty, als er seine Leidenschaft für das mixen entdeckte. Dies soll auch andere helfen, die seine Geschichte lesen und macht ihn allgemein viel sympathischer.
+
+## Issue:  Conversation Design Canvas und MVA
+https://github.com/ID-Start-Winter22/Barty/issues/27
+https://github.com/ID-Start-Winter22/Barty/issues/26
+
+-
 
 ## Issue: Dialog Verlauf
 Barty ist sehr gesprächig und kontaktfreudig. Es musste wirken, als ob man mit einem Freund redet
@@ -22,7 +46,9 @@ Das Darstellen des Dialoges viel uns schwierig, da wir keinen linearen Chatverla
 - Text wurde eingegrenzt
 
 ## Issue: JSONS mit Cocktails
-Problem: Die API die wir implementieren wollten, hatte nicht die wichtigsten Informationen, die wir für unseren Chatbot benötigten. So gab es keine Geschmacksrichtungen. 
+https://github.com/ID-Start-Winter22/Barty/issues/31
+
+Problem: Die API die wir implementieren wollten, hatte nicht die wichtigsten Informationen, die wir für unseren Chatbot benötigten. So gab es keine Geschmacksrichtungen und deutsche Überstzungen für Zutaten und Zubereitung. 
 Lösung: Deshalb hat Linus vorgeschlagen, dass wir die API nicht verwenden und einen JSON File mit allen wichtigen Informationen schreiben. Diese hat Julia dann erstellt und gab dann die zusätzliche Information noch an. Am nächsten Tag hat Una, die JSONS noch verkürzt und entfernte unötige Informationen. Unten wird nur ein Beispiel aufgezeigt.
 ```json
 "Banana Milk Shake": {
@@ -205,7 +231,3 @@ class action_random_recipe(Action):
 
         return []
 ```
-## Issue: Team
-Dies ist kein offizielles Issue, doch ein Problem, was wir am Anfang hatten, was wir super behoben haben.
-Am Anfang des Sprint 0 waren wir stark aufgeteilt in die Designer und in die Technicker.
-Als Lösung haben wir uns entschieden, dass jeder etwas von allem macht. Weshalb wir uns zusammen treffen um den Code zu verstehen und auch versuchen gemeinsam zu schreiben. Dazu teilen wir unsere Aufgabe besser ein.
