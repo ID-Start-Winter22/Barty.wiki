@@ -17,13 +17,13 @@ Für dieses Issue hat Julia zusammen mit dem Team alles organisatorisches Bespro
 Das Design bei Barty, war zu detailliert:
 - Design wurde versucht zu minimalisieren und mit Farben wurde herumgespielt
 - Weitere Namensideen genannt: Haben uns aber für das selber wie davor entschieden
-<img src="https://user-images.githubusercontent.com/117378935/206927643-cce8ebca-b6ab-4d80-b1ef-13011b148924.png" height="100">
-<img src="https://user-images.githubusercontent.com/117378935/206927642-652d2209-748f-4f4e-86cf-5e1d7496022c.png" height="130">
-<img src="https://user-images.githubusercontent.com/117378935/206927858-785df805-27ce-40d0-839f-180496655be0.png" height="170">
-<img src="https://user-images.githubusercontent.com/114603874/207986060-2e89b2e6-aa0e-4614-8b6b-587301a4cc80.png" height="170">
-<img src="https://user-images.githubusercontent.com/114603874/207986075-d5b85b32-0d27-4b31-aa0b-abf5049fe4c1.png" height="170">
-<img src="https://user-images.githubusercontent.com/114603874/207986080-aa999bc5-06e2-46f4-b0cb-78f8dda30683.png" height="170">
-<img src="https://user-images.githubusercontent.com/114603874/207986088-37061a02-9140-4713-b61e-e43704eb9b4f.png" height="170">
+<img src="https://user-images.githubusercontent.com/117378935/206927643-cce8ebca-b6ab-4d80-b1ef-13011b148924.png" height="110">
+<img src="https://user-images.githubusercontent.com/117378935/206927642-652d2209-748f-4f4e-86cf-5e1d7496022c.png" height="100">
+<img src="https://user-images.githubusercontent.com/117378935/206927858-785df805-27ce-40d0-839f-180496655be0.png" height="100">
+<img src="https://user-images.githubusercontent.com/114603874/207986060-2e89b2e6-aa0e-4614-8b6b-587301a4cc80.png" height="100">
+<img src="https://user-images.githubusercontent.com/114603874/207986075-d5b85b32-0d27-4b31-aa0b-abf5049fe4c1.png" height="100">
+<img src="https://user-images.githubusercontent.com/114603874/207986080-aa999bc5-06e2-46f4-b0cb-78f8dda30683.png" height="100">
+<img src="https://user-images.githubusercontent.com/114603874/207986088-37061a02-9140-4713-b61e-e43704eb9b4f.png" height="100">
 
 ## Issue: Geschichte zu Barty
 https://github.com/ID-Start-Winter22/Barty/issues/25
