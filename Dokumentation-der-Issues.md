@@ -1,5 +1,3 @@
-# Dokumenation der Issues
-
 ## Issue: Team
 Dies ist kein offizielles Issue, doch ein Problem, was wir am Anfang hatten, was wir super behoben haben.
 Am Anfang des Sprint 0 waren wir stark aufgeteilt in die Designer und in die Technicker.
