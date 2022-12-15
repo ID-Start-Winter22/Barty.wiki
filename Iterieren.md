@@ -1,8 +1,13 @@
 # Icons
 
-<img src="https://user-images.githubusercontent.com/117378935/206927858-785df805-27ce-40d0-839f-180496655be0.png" width="270">
+<img src="https://user-images.githubusercontent.com/117378935/206927858-785df805-27ce-40d0-839f-180496655be0.png" width="370">
 <img src="https://user-images.githubusercontent.com/117378935/206927642-652d2209-748f-4f4e-86cf-5e1d7496022c.png" width="270">
 <img src="https://user-images.githubusercontent.com/117378935/206927643-cce8ebca-b6ab-4d80-b1ef-13011b148924.png" width="270">
+<img src="https://user-images.githubusercontent.com/116882946/207914740-eb9ca816-9fa3-4982-90d4-e7bf9fd0ff77.png" width="270">
+<img src="https://user-images.githubusercontent.com/116882946/207918461-fecd17c2-d10d-43ef-be03-37c320227d88.png" width="270">
+<img src="https://user-images.githubusercontent.com/116882946/207918499-29d87075-a2a7-42dc-926f-7e12118cc380.png" width="270">
+<img src="https://user-images.githubusercontent.com/116882946/207919342-7f328a0c-7b0b-4023-ac05-e8e8bda3b79b.png" width="270">
+
 
 # Namen
 * q
