@@ -12,8 +12,8 @@
 <img src="https://user-images.githubusercontent.com/116882946/207983596-1a76fb9a-3511-4923-9481-c38cbbc88628.png" width="270">
 
 # Namen
-* q
-* q
-* q
+* Marty
+* Bartipsy
+* Botail
 
 Wir haben uns trotzdem als Gruppe dazu entschieden bei unserem ursprünglichen Namen **Barty** zu bleiben. Da dieser unserer Meinung nach am besten den Charakter von Barty wiederspiegelt.
