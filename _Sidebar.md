@@ -1,6 +1,6 @@
 ### Sprint Review
-* [Sprint 0]()
-* [Sprint 1]()
+* [Sprint 0](https://github.com/ID-Start-Winter22/Barty/wiki/Sprint-0-Review)
+* [Sprint 1](https://github.com/ID-Start-Winter22/Barty/wiki/Sprint-1-Review)
 
 ### Sprint 0
 * [Konzeptplanung](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Konzeptplanung)
