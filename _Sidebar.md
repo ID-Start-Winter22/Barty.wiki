@@ -28,3 +28,5 @@
 * [Geschichte](https://github.com/ID-Start-Winter22/Barty/wiki/Geschichte)
 * [Dialog](https://github.com/ID-Start-Winter22/Barty/wiki/Dialoggestaltung)
 * [Dokumentation der Issues](https://github.com/ID-Start-Winter22/Barty/wiki/Dokumentation-der-Issues)
+
+### Sprint 2
