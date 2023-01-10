@@ -30,3 +30,4 @@
 * [Dokumentation der Issues](https://github.com/ID-Start-Winter22/Barty/wiki/Dokumentation-der-Issues)
 
 ### Sprint 2
+* [User Testing](https://github.com/ID-Start-Winter22/Barty/wiki/User-Testing)
