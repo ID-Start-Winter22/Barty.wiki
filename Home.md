@@ -6,7 +6,7 @@ Lust auf einen Mojito oder lieber eine Margarita? [😎](https://emojipedia.org/
 
 <img align="right" width="450" height="300" src="https://user-images.githubusercontent.com/117378935/202910074-a1dddcd6-0223-48e3-8c1e-607e25b08b54.png">
 
-Egal ob zu Hause oder in einem Bar, er kann echt hilfreich sein. 
+Egal ob zu Hause oder in einer Bar, er kann echt hilfreich sein. 
 
 # Warum Barty? 
 
