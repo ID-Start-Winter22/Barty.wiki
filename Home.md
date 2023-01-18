@@ -12,7 +12,7 @@ Egal ob zu Hause oder in einem Bar, er kann echt hilfreich sein.
 
 Du weißt nicht, was du trinken sollst? Keine Sorge, Barty kann dir nach dem Zufallsprinzip einen vorschlagen oder dir empfehlen, was du mit den Zutaten machen kannst, die du zu Hause hast.
 
-Barty kann dich mit neuen Cocktails kennenlernen, die Rezepte von vershiedenen Cocktails anbieten und dich noch zum lächeln bringen. Manche denken er fragt zu viel, aber seine Vorschläge enttäuschen am Ende nicht! 
+Barty kann dich mit neuen Cocktails vertraut machen, die Rezepte von verschiedenen Cocktails anbieten und dich noch zum lächeln bringen. Manche denken er fragt zu viel, aber seine Vorschläge enttäuschen am Ende nicht! 
 
 Aber ein Zauberer ist er auch nicht. Leider kennt er sich nicht mit Google aus und nutzt nur sein eigenes Wissen. [🧠](https://emojipedia.org/brain/) 
 Er sagt, er sei noch Old School. Deshalb experimentiert er nicht gerne und empfiehlt auch nicht gerne alternative Zutaten.🚫
