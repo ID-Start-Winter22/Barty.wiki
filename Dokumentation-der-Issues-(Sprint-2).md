@@ -18,10 +18,13 @@ https://github.com/ID-Start-Winter22/Barty/issues/44
 
 Um Barty, eine tiefere Persönlichkeit zu verleihen, haben wir uns entschieden, ihm ein digitales Zuhause zu geben. 
 
-Dafür hat Una ein Plakat erstellt, welches eine Bar darstellt, die für Barty von großer Bedeutung ist. Diese Bar hat durch seine Hintergrundgeschichte eine tiefe Verbindung zu ihm und ist für ihn wie ein zweites Zuhause. 
+Dafür hat Una ein Plakat erstellt, welches eine Bar darstellt, die für Barty von großer Bedeutung ist. Diese Bar hat durch seine [Hintergrundgeschichte](https://github.com/ID-Start-Winter22/Barty/wiki/Geschichte) eine tiefe Verbindung zu ihm und ist für ihn wie ein zweites Zuhause. 
 
 Durch dieses Plakat können die Nutzer des Chatbots eine vorstellbare Umgebung haben, in der Barty agiert und somit eine tiefere Beziehung aufbauen.
 Es gibt Barty eine Identität und einen Kontext, der ihn von anderen Chatbots unterscheidet und ihn mehr als bloße Funktion erscheinen lässt.
+
+![](https://github.com/ID-Start-Winter22/Barty/blob/main/Barty_Plakat.png)
+
 
 ## Issue 45: Dialog iterieren
 https://github.com/ID-Start-Winter22/Barty/issues/45
