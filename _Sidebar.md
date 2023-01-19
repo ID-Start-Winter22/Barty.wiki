@@ -1,6 +1,7 @@
 ### Sprint Review
 * [Sprint 0](https://github.com/ID-Start-Winter22/Barty/wiki/Sprint-0-Review)
 * [Sprint 1](https://github.com/ID-Start-Winter22/Barty/wiki/Sprint-1-Review)
+* [Sprint 2](https://github.com/ID-Start-Winter22/Barty/wiki/Sprint-2-Review)
 
 ### Sprint 0
 * [Konzeptplanung](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Konzeptplanung)
@@ -31,3 +32,6 @@
 
 ### Sprint 2
 * [User Testing](https://github.com/ID-Start-Winter22/Barty/wiki/User-Testing)
+* [Iterieren]()
+* [digitales Zuhause]()
+* [Dokumentation der Issues](https://github.com/ID-Start-Winter22/Barty/wiki/Dokumentation-der-Issues-(Sprint-2))
