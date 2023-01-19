@@ -24,6 +24,8 @@ Durch dieses Plakat können die Nutzer des Chatbots eine vorstellbare Umgebung h
 Es gibt Barty eine Identität und einen Kontext, der ihn von anderen Chatbots unterscheidet und ihn mehr als bloße Funktion erscheinen lässt.
 
 ## Issue 45: Dialog iterieren
+https://github.com/ID-Start-Winter22/Barty/issues/45
+
 Das User Testing hat uns viel Feedback zum Dialogverlauf unseres Prototyps geliefert. Aufgrund dessen haben wir uns entschieden, den Dialogverlauf entsprechend den Wünschen der befragten Personen anzupassen und weiter zu verbessern
 
 
