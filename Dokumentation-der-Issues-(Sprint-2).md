@@ -3,9 +3,9 @@ https://github.com/ID-Start-Winter22/Barty/issues/42
 
 Julia hat passende Teilnehmer für das User Testing ausgewählt, indem sie Personen aus ihrem Umfeld entsprechend unserer Zielgruppe angesprochen hat.
 
-Nachdem sie genügend Teilnehmer gefunden hatte, führte Tatjana das User Testing durch. Der Chatbot stellte den Teilnehmern verschiedene Fragen zu ihrem Cocktailgeschmack, anhand ihrer Antworten schlug der Chatbot dann personalisierte Cocktailrezepte vor.
+Nachdem sie genügend Teilnehmer gefunden hatte, führte Tatjana das User Testing durch. Der Chatbot stellte den Teilnehmern verschiedene Fragen zu ihrem Cocktailgeschmack, anhand ihrer Antworten schlug der Chatbot dann personalisierte Cocktailrezepte vor. Sie sahen sich auch die Wiki Seite an und gaben ihren Feedback dazu.
 
-Die Teilnehmer gaben an, dass der Chatbot einfach zu bedienen und die vorgeschlagenen Rezepte gut gewählt waren. Insgesamt war das User Testing ein Erfolg und gab mir wertvolle Rückmeldungen, die ich in die Weiterentwicklung des Chatbots einfließen lassen werde.
+Die Teilnehmer gaben an, dass der Chatbot einfach zu bedienen und die vorgeschlagenen Rezepte gut gewählt waren. Insgesamt war das User Testing ein Erfolg und gab mir wertvolle Rückmeldungen, die wir in die Weiterentwicklung des Chatbots einfließen lassen werde.
 
 
 ## Issue 43:  Actions schreiben
@@ -28,7 +28,7 @@ Es gibt Barty eine Identität und einen Kontext, der ihn von anderen Chatbots un
 ## Issue 45: Dialog iterieren
 https://github.com/ID-Start-Winter22/Barty/issues/45
 
-Das User Testing hat uns viel Feedback zum Dialogverlauf unseres Prototyps geliefert. Aufgrund dessen haben wir uns entschieden, den Dialogverlauf entsprechend den Wünschen der befragten Personen anzupassen und weiter zu verbessern. Diese Aufgabe hat Tatjana übernommen.
+Das User Testing hat uns viel Feedback zum Dialogverlauf unseres Prototyps geliefert. Aufgrund dessen haben wir uns entschieden, den Dialogverlauf entsprechend den Wünschen der befragten Personen anzupassen und weiter zu verbessern. Diese Aufgabe hat Tatjana übernommen. Dabei hat sie nur den Dialog verkürzt und die kritisierten Funktionen rausgenommen.
 
 
 ## Issue 46: AWS implementieren
