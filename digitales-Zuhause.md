@@ -1,1 +1,1 @@
-ss
+![](https://github.com/ID-Start-Winter22/Barty/blob/main/Barty_Plakat.png)
