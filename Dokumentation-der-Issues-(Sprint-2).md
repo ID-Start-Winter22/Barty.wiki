@@ -28,13 +28,13 @@ Es gibt Barty eine Identität und einen Kontext, der ihn von anderen Chatbots un
 ## Issue 45: Dialog iterieren
 https://github.com/ID-Start-Winter22/Barty/issues/45
 
-Das User Testing hat uns viel Feedback zum Dialogverlauf unseres Prototyps geliefert. Aufgrund dessen haben wir uns entschieden, den Dialogverlauf entsprechend den Wünschen der befragten Personen anzupassen und weiter zu verbessern
+Das User Testing hat uns viel Feedback zum Dialogverlauf unseres Prototyps geliefert. Aufgrund dessen haben wir uns entschieden, den Dialogverlauf entsprechend den Wünschen der befragten Personen anzupassen und weiter zu verbessern. Diese Aufgabe hat Tatjana übernommen.
 
 
 ## Issue 46: AWS implementieren
 https://github.com/ID-Start-Winter22/Barty/issues/46
 
-Linus und Julia haben den Chatbot Prototypen auf einem AWS-Server implementiert, um ihn in einer produktionsähnlichen Umgebung zu testen und zu evaluieren. Dies ermöglicht es uns, den Chatbot in einer realistischen Umgebung zu testen und das Verhalten des Chatbots unter realen Bedingungen zu beobachten.
+Linus hat den Chatbot Prototypen auf einem AWS-Server implementiert, um ihn in einer produktionsähnlichen Umgebung zu testen und zu evaluieren. Dies ermöglicht es uns, den Chatbot in einer realistischen Umgebung zu testen und das Verhalten des Chatbots unter realen Bedingungen zu beobachten.
 
 Um es den Besuchern der Wiki-Seite einfacher zu machen, den Prototypen direkt zu testen, haben wir zusätzlich einen QR-Code eingefügt, durch den die Besucher direkt auf die Chatbot-Seite gelangen können. So können sie den Prototypen direkt auf ihren mobilen Geräten ausprobieren und uns Feedback geben.
 
@@ -48,7 +48,7 @@ Um den Besuchern unserer Wiki einen besseren Einblick in unseren Arbeitsprozess 
 ## Issue 48: Domain, NLU's und Stories
 https://github.com/ID-Start-Winter22/Barty/issues/48
 
-Um auf die Kritik der befragten Personen beim User Testing einzugehen und die angepasste Dialoggestaltung umzusetzen, hat Julia zusammen mit Una die Dialog-Stories angepasst. Sie haben die Änderungen auch in die Rasa-Domain übernommen. Auf diese Weise konnten sie sicherstellen, dass die angepasste Dialogstruktur im Chatbot implementiert wurde und die Nutzer davon profitieren können.
+Um auf die Kritik der befragten Personen beim User Testing einzugehen und die angepasste Dialoggestaltung umzusetzen, haben Julia und Una die Dialog-Stories angepasst. Sie haben die Änderungen auch in die Rasa-Domain übernommen. Auf diese Weise konnten sie sicherstellen, dass die angepasste Dialogstruktur im Chatbot implementiert wurde und die Nutzer davon profitieren können.
 
 
 ## Issue 49: Spint Review erstellen
