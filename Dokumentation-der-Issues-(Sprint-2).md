@@ -54,4 +54,4 @@ Um auf die Kritik der befragten Personen beim User Testing einzugehen und die an
 ## Issue 49: Spint Review erstellen
 https://github.com/ID-Start-Winter22/Barty/issues/49
 
-Für dieses Issue hat Tatjana zusammen mit dem Team alles organisatorisches Besprochen und eine PowerPoint zu den Abgaben im Themenbereich Design erstellt.
+Für dieses Issue hat Julia zusammen mit dem Team alles organisatorisches Besprochen und eine PowerPoint zu den Abgaben im Themenbereich Design erstellt.
