@@ -2,7 +2,7 @@
 * [Sprint 0](https://github.com/ID-Start-Winter22/Barty/wiki/Sprint-0-Review)
 * [Sprint 1](https://github.com/ID-Start-Winter22/Barty/wiki/Sprint-1-Review)
 * [Sprint 2](https://github.com/ID-Start-Winter22/Barty/wiki/Sprint-2-Review)
-* [Abschlusspräsentation]()
+* [Abschlusspräsentation](https://github.com/ID-Start-Winter22/Barty/wiki/Abschlusspr%C3%A4sentation)
 
 ### Sprint 0
 * [Konzeptplanung](https://github.com/ID-Start-Winter22/chat-team-8/wiki/Konzeptplanung)
