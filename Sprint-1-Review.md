@@ -1,4 +1,4 @@
-[Hier](https://github.com/ID-Start-Winter22/Barty/blob/aba3adcfa3a7b3230a553b0b693b6ca65361f9b8/Sprint%20Review%201.pdf) ist der Link zu unserem Sprint Review 1
+[Hier](https://github.com/ID-Start-Winter22/Barty/blob/aba3adcfa3a7b3230a553b0b693b6ca65361f9b8/Sprint%20Review%201.pdf) ist der Link zu unserem Sprint 1 Review
 
 ![Sprint Review 1-1](https://user-images.githubusercontent.com/114603874/207988840-ffa86451-3dc7-404b-ac33-dba3914dec6f.png)
 ![Sprint Review 1-2](https://user-images.githubusercontent.com/114603874/207988845-a4822553-2a0d-4f7b-9899-c0e9431be71b.png)
