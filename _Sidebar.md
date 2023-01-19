@@ -32,6 +32,6 @@
 
 ### Sprint 2
 * [User Testing](https://github.com/ID-Start-Winter22/Barty/wiki/User-Testing)
-* [Iterieren]()
+* [Iterieren](https://github.com/ID-Start-Winter22/Barty/wiki/Iterieren-Look&Feel)
 * [digitales Zuhause](https://github.com/ID-Start-Winter22/Barty/wiki/digitales-Zuhause)
 * [Dokumentation der Issues](https://github.com/ID-Start-Winter22/Barty/wiki/Dokumentation-der-Issues-(Sprint-2))
