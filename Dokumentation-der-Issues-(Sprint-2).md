@@ -22,6 +22,7 @@ Dafür hat Una ein Plakat erstellt, welches eine Bar darstellt, die für Barty v
 
 Durch dieses Plakat können die Nutzer des Chatbots eine vorstellbare Umgebung haben, in der Barty agiert und somit eine tiefere Beziehung aufbauen.
 Es gibt Barty eine Identität und einen Kontext, der ihn von anderen Chatbots unterscheidet und ihn mehr als bloße Funktion erscheinen lässt.
+
 <img src="https://github.com/ID-Start-Winter22/Barty/blob/main/Barty_Plakat.png" width="370">
 
 
