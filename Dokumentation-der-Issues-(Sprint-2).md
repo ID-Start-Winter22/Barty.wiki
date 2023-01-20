@@ -43,7 +43,7 @@ Um es den Besuchern der Wiki-Seite einfacher zu machen, den Prototypen direkt zu
 ## Issue 47: Dokumentie die Issues
 https://github.com/ID-Start-Winter22/Barty/issues/47
 
-Um den Besuchern unserer Wiki einen besseren Einblick in unseren Arbeitsprozess zu geben und ihnen eine Übersicht über die Schritte und Aktivitäten unserer Arbeit zu ermöglichen, hat Julia, alle erstellten Aufgaben, die im Rahmen des Sprint 2 bearbeitet wurden, auf der Wiki-Seite zu dokumentieren und zu verlinken.
+Um den Besuchern unserer Wiki einen besseren Einblick in unseren Arbeitsprozess zu geben und ihnen eine Übersicht über die Schritte und Aktivitäten unserer Arbeit zu ermöglichen, hat Linus, alle erstellten Aufgaben, die im Rahmen des Sprint 2 bearbeitet wurden, auf der Wiki-Seite zu dokumentieren und zu verlinken.
 
 
 ## Issue 48: Domain, NLU's und Stories
