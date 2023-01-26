@@ -1,1 +1,1 @@
-ss
+[Hier](https://github.com/ID-Start-Winter22/Barty/blob/main/Abschlusspr%C3%A4sentation2-min.pdf) ist der Link zu unserem Sprint 0 Review
