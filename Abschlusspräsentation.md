@@ -1,1 +1,12 @@
 [Hier](https://github.com/ID-Start-Winter22/Barty/blob/main/Abschlusspr%C3%A4sentation2-min.pdf) ist der Link zu unserem Sprint 0 Review
+![image](https://user-images.githubusercontent.com/114603874/214952320-428fba77-9706-4f72-b4ca-6dd0a6ca83c9.png)
+![image](https://user-images.githubusercontent.com/114603874/214952342-2fbaf6b5-a249-448d-9fed-4137105c15f1.png)
+![image](https://user-images.githubusercontent.com/114603874/214952361-410b5faf-ef44-4033-96a3-c7618e90ff3d.png)
+![image](https://user-images.githubusercontent.com/114603874/214952366-5859cb4c-1dcd-4ace-a251-c0e4df812f49.png)
+![image](https://user-images.githubusercontent.com/114603874/214952376-5fbdf8b6-5316-4a14-9dfe-5875a4816a97.png)
+![image](https://user-images.githubusercontent.com/114603874/214952408-645d1348-5095-4097-b484-d24a3b1edd72.png)
+![image](https://user-images.githubusercontent.com/114603874/214952417-53031156-06e1-4f01-b72a-84c0575565f9.png)
+![image](https://user-images.githubusercontent.com/114603874/214952431-e487bf01-0d71-4444-b15c-c5dca9a8faf4.png)
+![image](https://user-images.githubusercontent.com/114603874/214952441-afab3b93-0604-4077-974a-05d8ef63da54.png)
+![image](https://user-images.githubusercontent.com/114603874/214952458-b704f84b-d7a4-4728-9f83-dc43ee79c4b2.png)
+![image](https://user-images.githubusercontent.com/114603874/214952472-1147f0cf-0a91-4ed4-8e02-b1f9d96fe36b.png)
